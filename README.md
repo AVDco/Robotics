@@ -6,6 +6,13 @@ setup/build tooling for this machine.
 
 ## Contents
 
+**[Astro A2-W telemetry wrapper](astro_a2w/README.md)** — run `python3 -m astro_a2w`
+from `/mnt/c/Robotics` in WSL for an offline, read-only demo with synthetic data.
+
+**[Astro A2-W live in DimOS](DimOS/astro/README.md)** — select **5** in the
+DimOS launcher for live sensor monitoring or **6** for the
+[live SLAM floor map and saved path](DimOS/astro/README.md#garage-mapping).
+
 | Path | Upstream | Purpose |
 |---|---|---|
 | `unitree_sdk2/` | [unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2) | C++ SDK v2 (DDS / CycloneDDS) — current gen: Go2, B2, G1, H1, H2, R1 |

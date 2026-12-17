@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astro-dimos"
+version = "0.1.0"
+description = "Read-only Astro A2-W input for the Robotics DimOS installation"
+requires-python = ">=3.12"
+dependencies = ["dimos==0.0.16.post1", "rerun-sdk==0.32.0", "numpy"]
+
+[project.entry-points."dimos.blueprints"]
+unitree-a2w = "astro_dimos.source:AstroA2W"
+unitree-a2w-map = "astro_dimos.slam:AstroSlam"
+
+[tool.setuptools]
+packages = ["astro_dimos"]

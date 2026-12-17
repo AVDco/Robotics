@@ -1,0 +1,6 @@
+# Keep the local installation and upstream checkout separate from the launch scripts.
+/*.lnk
+/source/
+/launch/*
+!/launch/*.sh
+!/launch/check.py

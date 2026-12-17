@@ -9,6 +9,9 @@ __pycache__/
 .venv/
 venv/
 
+# Local DimOS mapping sessions (floor plans and position history).
+/DimOS/maps/
+
 # CMake
 CMakeCache.txt
 CMakeFiles/
