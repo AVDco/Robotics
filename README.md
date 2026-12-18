@@ -38,8 +38,7 @@ Everything runs inside **WSL2 → Ubuntu 22.04** (the SDKs are Linux-only).
 | ROS 2 | Humble + `rmw_cyclonedds_cpp` | `/opt/ros/humble` |
 | Rust | 1.99.1 | `~/.cargo` |
 
-WSL user `aidyn` (password `unitree`), passwordless sudo. Repos are reachable from WSL at
-`/mnt/c/Robotics`.
+In WSL, open the workspace at `/mnt/c/Robotics`.
 
 Environment variables are set globally by `/etc/profile.d/unitree-env.sh` and
 `/etc/profile.d/ros2-env.sh`:
@@ -199,7 +198,6 @@ ros2 topic list
 - Builds happen on `/mnt/c` (DrvFs) — functional but slower than the Linux filesystem.
 - `unitree_sdk2_rs/build.rs` regenerates `gen/gen_topics.inc` on every build, which shows
   the submodule as dirty; `git -C unitree_sdk2_rs checkout -- gen/gen_topics.inc` resets it.
-- WSL user password is `unitree`; change it with `passwd` inside WSL.
 
 ## Updating upstream code
 
