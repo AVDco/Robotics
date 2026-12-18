@@ -31,6 +31,9 @@ Do not infer personal identity from account names, camera images, or face detect
 - Camera/vision work is read-only with respect to the robot: no motion commands.
 - Do not interpret setup or development requests as authorization to change live
   robot configurations or enable motion.
+- **No deployment to the A2-W robot without the operator's explicit approval**
+  (operator instruction, 2026-12-17): no services, configurations, binaries or
+  firmware changes on PC2, the dock, the gimbal or the robot itself.
 - Preserve runtime databases, existing user profiles, and unrelated work.
 - Follow `Astro_dog/AGENTS.md` for detailed robot safety and deployment guidance.
 
